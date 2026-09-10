@@ -19,6 +19,4 @@ Une page simple avec une photo de profil, un pseudo et une courte présentation.
 
 ## Voir le site en ligne
 
-👉 https://ton-pseudo.github.io/nom-du-depot/
-
-*(remplace ce lien une fois GitHub Pages activé)*
+👉 https://dylannchaffot.github.io/page-de-presentation/
